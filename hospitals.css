@@ -1,0 +1,104 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+/* NAVBAR */
+nav {
+  background: #c1121f;
+  color: white;
+  padding: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+}
+
+nav b {
+  margin-right: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  opacity: 0.9;
+}
+
+/* PAGE CONTAINER */
+.container {
+  max-width: 1040px;
+  margin: 40px auto;
+  padding: 0 24px 40px;
+}
+
+.page-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 30px;
+  padding: 28px 26px;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 24px 40px rgba(0, 0, 0, 0.06);
+}
+
+.page-intro h2 {
+  margin: 0 0 10px;
+}
+
+.page-intro p {
+  margin: 0;
+  color: #4b4b4b;
+  line-height: 1.75;
+}
+
+.hospital-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* HOSPITAL CARD */
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.08);
+  border-left: 6px solid #b91c1c;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  background: #b91c1c;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.95;
+}
+
+@media (max-width: 880px) {
+  .page-intro {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hospital-grid {
+    grid-template-columns: 1fr;
+  }
+}

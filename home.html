@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!-- Defines the document type as HTML5 -->
+<html>
+<!-- Root element of the HTML document -->
+
+<head>
+    <!-- Contains meta-information about the document -->
+    <title>BloodLink Home</title>
+    <!-- Sets the title shown in the browser tab -->
+    <link rel="stylesheet" href="home.css">
+    <!-- Loads the CSS file that styles the home page layout and colors -->
+</head>
+
+<body>
+    <!-- The visible content area of this web page -->
+
+    <!-- NAVBAR -->
+    <!-- Top navigation bar with links to all main pages -->
+    <nav>
+        <b>BloodLink ❤️</b>
+        <!-- Brand name and friendly logo text -->
+        <a href="home.html">Home</a>
+        <!-- Link to the home page -->
+        <a href="donate.html">Donate</a>
+        <!-- Link to the donate page where people can register as donors -->
+        <a href="donors.html">Donors</a>
+        <!-- Link to view the list of available donors -->
+        <a href="request.html">Request</a>
+        <!-- Link to request blood for a patient -->
+        <a href="hospitals.html">Hospitals</a>
+        <!-- Link to the page with partner hospital information -->
+        <a href="contact.html">Contact</a>
+        <!-- Link to the contact page for support messages -->
+        <a href="about.html">About</a>
+        <!-- Link to the about page describing the BloodLink system -->
+    </nav>
+
+    <main class="hero">
+        <!-- Main hero section that introduces the service and shows quick actions -->
+        <div class="hero-copy">
+            <!-- Left section contains the welcome headline, description, and buttons -->
+            <h1>Welcome to BloodLink ❤️</h1>
+            <!-- Main headline inviting visitors to use the service -->
+            <p>We connect blood donors, hospitals, and people in need quickly and safely.</p>
+            <!-- Short description that explains the purpose of the site -->
+            <div class="hero-buttons">
+                <!-- Buttons that prompt the visitor to donate or request blood -->
+                <a class="btn" href="donate.html">Become a Donor</a>
+                <!-- Primary action: go to the donor registration page -->
+                <a class="btn secondary" href="request.html">Request Blood</a>
+                <!-- Secondary action: go to the blood request page -->
+            </div>
+        </div>
+        <div class="hero-stats">
+            <!-- Right section displays quick service statistics -->
+            <div class="stat-card">
+                <!-- Static card showing support availability -->
+                <h3>24/7</h3>
+                <p>Support</p>
+            </div>
+            <div class="stat-card">
+                <!-- Dynamic card showing the number of donors saved in localStorage -->
+                <h3 id="stat-donors">0</h3>
+                <p>Registered donors</p>
+            </div>
+            <div class="stat-card">
+                <!-- Dynamic card showing the number of blood requests saved in localStorage -->
+                <h3 id="stat-requests">0</h3>
+                <p>Saved requests</p>
+            </div>
+        </div>
+    </main>
+
+    <section class="features">
+        <!-- Section listing the app's main benefits -->
+        <div class="feature-card">
+            <!-- Feature card for fast matching service -->
+            <h3>Fast Matching</h3>
+            <p>Find the right blood type in your area within seconds.</p>
+        </div>
+        <div class="feature-card">
+            <!-- Feature card that shows trusted partners and safe donors -->
+            <h3>Verified Partners</h3>
+            <p>Work with trusted hospitals and verified donors.</p>
+        </div>
+        <div class="feature-card">
+            <!-- Feature card about community support and caring for patients -->
+            <h3>Community Care</h3>
+            <p>Support local patients through safe donation requests.</p>
+        </div>
+    </section>
+
+    <script src="index.js"></script>
+    <!-- Loads the shared JavaScript file that updates stats and handles page actions -->
+</body>
+
+</html>

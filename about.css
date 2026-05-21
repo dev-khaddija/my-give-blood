@@ -1,0 +1,33 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+nav {
+  background: red;
+  color: white;
+  padding: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+}
+
+nav b {
+  margin-right: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  opacity: 0.9;
+}
+
+.container {
+  padding: 40px;
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- Defines the document type as HTML5 -->
+<html>
+<!-- Root element of the HTML document -->
+
+<head>
+    <!-- Contains meta-information about the document -->
+    <title>Donate</title>
+    <!-- Sets the title of the page displayed in the browser tab -->
+    <link rel="stylesheet" href="donate.css">
+    <!-- Links to the external CSS file for styling the donate page -->
+</head>
+
+<body>
+    <!-- Contains the visible content of the web page -->
+
+    <nav>
+        <!-- Navigation bar for site-wide links -->
+        <b>BloodLink ❤️</b>
+        <!-- Site logo/brand name -->
+        <a href="home.html">Home</a>
+        <!-- Link to home page -->
+        <a href="donate.html">Donate</a>
+        <!-- Link to donate page -->
+        <a href="donors.html">Donors</a>
+        <!-- Link to donors page -->
+        <a href="request.html">Request</a>
+        <!-- Link to request page -->
+        <a href="hospitals.html">Hospitals</a>
+        <!-- Link to hospitals page -->
+        <a href="contact.html">Contact</a>
+        <!-- Link to contact page -->
+        <a href="about.html">About</a>
+        <!-- Link to about page -->
+    </nav>
+
+    <div class="container">
+        <!-- Main content container -->
+
+        <h2>Become a Donor</h2>
+        <!-- Page heading -->
+
+        <form id="donorForm">
+            <!-- Form for donor registration -->
+
+            <input id="name" placeholder="Name" required>
+            <!-- Input field for donor's name, required -->
+            <select id="blood" required>
+                <!-- Dropdown for blood group selection, required -->
+                <option value="">Select Blood Group</option>
+                <!-- Default option -->
+                <option>O+</option>
+                <option>O-</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+            </select>
+            <input id="location" placeholder="Location" required>
+            <!-- Input field for donor's location, required -->
+
+            <button type="submit">Submit</button>
+            <!-- Submit button for the form -->
+            <p id="donorMsg" class="status-message"></p>
+            <!-- Element to display success/error messages -->
+
+        </form>
+
+    </div>
+
+    <script src="index.js"></script>
+    <!-- Links to the main JavaScript file for form handling -->
+</body>
+
+</html>

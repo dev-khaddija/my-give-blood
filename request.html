@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- Defines the document type as HTML5 -->
+<html>
+<!-- Root element of the HTML document -->
+
+<head>
+    <!-- Contains meta-information about the document -->
+    <title>Request Blood</title>
+    <!-- Sets the title of the page displayed in the browser tab -->
+    <link rel="stylesheet" href="request.css">
+    <!-- Links to the external CSS file for styling the request page -->
+</head>
+
+<body>
+    <!-- Contains the visible content of the web page -->
+
+    <nav>
+        <!-- Navigation bar for site-wide links -->
+        <b>BloodLink ❤️</b>
+        <!-- Site logo/brand name -->
+        <a href="home.html">Home</a>
+        <!-- Link to home page -->
+        <a href="donate.html">Donate</a>
+        <!-- Link to donate page -->
+        <a href="donors.html">Donors</a>
+        <!-- Link to donors page -->
+        <a href="request.html">Request</a>
+        <!-- Link to request page -->
+        <a href="hospitals.html">Hospitals</a>
+        <!-- Link to hospitals page -->
+        <a href="contact.html">Contact</a>
+        <!-- Link to contact page -->
+        <a href="about.html">About</a>
+        <!-- Link to about page -->
+    </nav>
+
+    <div class="container">
+        <!-- Main content container -->
+
+        <h2>Emergency Request 🚨</h2>
+        <!-- Page heading -->
+
+        <input id="patientName" placeholder="Patient Name" required>
+        <!-- Input field for patient's name, required -->
+        <input id="bloodNeeded" placeholder="Blood Needed" required>
+        <!-- Input field for blood type needed, required -->
+        <input id="hospital" placeholder="Hospital" required>
+        <!-- Input field for hospital name, required -->
+
+        <button id="requestBtn" type="button">Send Request</button>
+        <!-- Button to submit the blood request -->
+        <p id="requestMsg" class="status-message"></p>
+        <!-- Paragraph to display status messages after submission -->
+
+    </div>
+
+    <script src="index.js"></script>
+    <!-- Links to the main JavaScript file for request handling -->
+</body>
+
+</html>

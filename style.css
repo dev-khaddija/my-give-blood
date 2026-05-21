@@ -1,0 +1,58 @@
+/* Main container */
+.container {
+  max-width: 500px;     /* limit width */
+  margin: 40px auto;    /* center it */
+  padding: 20px;        /* space inside */
+  background: white;    /* white box */
+  border-radius: 10px;  /* smooth corners */
+  box-shadow: 0 0 10px rgba(0,0,0,0.1); /* soft shadow */
+}
+
+/* Title */
+.title {
+  text-align: center;   /* center text */
+  font-size: 24px;      /* make text bigger */
+  font-weight: bold;
+  color: #dc2626;       /* red color */
+  margin-bottom: 20px;
+}
+
+/* Form layout */
+.form {
+  display: flex;
+  flex-direction: column; /* stack items vertically */
+  gap: 10px;             /* space between inputs */
+}
+
+/* Input fields */
+.input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Button */
+.btn {
+  background: #dc2626;   /* red */
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #b91c1c;   /* darker red on hover */
+}
+
+/* Donor list */
+.list {
+  margin-top: 20px;
+}
+
+/* Donor card */
+.card {
+  background: #fee2e2;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}

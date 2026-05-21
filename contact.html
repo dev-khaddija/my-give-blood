@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!-- Defines the document type as HTML5 -->
+<html>
+<!-- Root element of the HTML document -->
+
+<head>
+    <!-- Contains meta-information about the document -->
+    <title>Contact BloodLink</title>
+    <!-- Sets the title of the page displayed in the browser tab -->
+
+    <!-- page-specific CSS -->
+    <link rel="stylesheet" href="contact.css">
+    <!-- Links to the external CSS file for styling the contact page -->
+</head>
+
+<body>
+    <!-- Contains the visible content of the web page -->
+
+    <!-- NAVBAR -->
+    <nav>
+        <!-- Navigation bar for site-wide links -->
+        <b>BloodLink ❤️</b>
+        <!-- Site logo/brand name -->
+        <a href="home.html">Home</a>
+        <!-- Link to home page -->
+        <a href="donate.html">Donate</a>
+        <!-- Link to donate page -->
+        <a href="donors.html">Donors</a>
+        <!-- Link to donors page -->
+        <a href="request.html">Request</a>
+        <!-- Link to request page -->
+        <a href="hospitals.html">Hospitals</a>
+        <!-- Link to hospitals page -->
+        <a href="about.html">About</a>
+        <!-- Link to about page -->
+    </nav>
+
+    <!-- CONTACT BOX -->
+    <div class="container">
+        <!-- Main content container -->
+
+        <h2>Contact Us 📞</h2>
+        <!-- Page heading -->
+
+        <!-- CONTACT FORM -->
+        <form id="contactForm">
+            <!-- Form for sending contact messages -->
+
+            <!-- user name -->
+            <input id="cname" placeholder="Your Name" required>
+            <!-- Input field for user's name, required -->
+
+            <!-- email -->
+            <input id="cemail" type="email" placeholder="Your Email" required>
+            <!-- Input field for user's email, required -->
+
+            <!-- message -->
+            <textarea id="cmessage" placeholder="Your Message" required></textarea>
+            <!-- Textarea for user's message, required -->
+
+            <!-- send button -->
+            <button type="submit">Send Message</button>
+            <!-- Button to submit the contact form -->
+
+        </form>
+
+        <!-- feedback message -->
+        <p id="msg"></p>
+        <!-- Paragraph to display feedback messages after submission -->
+
+    </div>
+
+    <!-- ONE shared JS file -->
+    <script src="index.js"></script>
+    <!-- Links to the main JavaScript file for form handling -->
+
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- Defines the document type as HTML5 -->
+<html>
+<!-- Root element of the HTML document -->
+
+<head>
+    <!-- Contains meta-information about the document -->
+    <title>Donors</title>
+    <!-- Sets the title of the page displayed in the browser tab -->
+    <link rel="stylesheet" href="donors.css">
+    <!-- Links to the external CSS file for styling the donors page -->
+</head>
+
+<body>
+    <!-- Contains the visible content of the web page -->
+
+    <nav>
+        <!-- Navigation bar for site-wide links -->
+        <b>BloodLink ❤️</b>
+        <!-- Site logo/brand name -->
+        <a href="home.html">Home</a>
+        <!-- Link to home page -->
+        <a href="donate.html">Donate</a>
+        <!-- Link to donate page -->
+        <a href="donors.html">Donors</a>
+        <!-- Link to donors page -->
+        <a href="request.html">Request</a>
+        <!-- Link to request page -->
+        <a href="hospitals.html">Hospitals</a>
+        <!-- Link to hospitals page -->
+        <a href="contact.html">Contact</a>
+        <!-- Link to contact page -->
+        <a href="about.html">About</a>
+        <!-- Link to about page -->
+    </nav>
+
+    <div class="container">
+        <!-- Main content container -->
+
+        <div class="page-header">
+            <!-- Header section with title and description -->
+            <div>
+                <h2>All Donors</h2>
+                <!-- Page heading -->
+                <p>Search the donor pool for blood type or location.</p>
+                <!-- Description -->
+            </div>
+            <div id="donorCount" class="count-badge"></div>
+            <!-- Badge to display the number of donors found -->
+        </div>
+
+        <div class="search-row">
+            <!-- Search input container -->
+            <input id="donorSearch" placeholder="Search by name, blood group, or location">
+            <!-- Input field for searching donors -->
+        </div>
+
+        <div id="donorList"></div>
+        <!-- Container where donor cards are dynamically added -->
+
+    </div>
+
+    <script src="index.js"></script>
+    <!-- Links to the main JavaScript file for donor listing and search -->
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff0f0;
+}
+
+nav {
+  background: red;
+  color: white;
+  padding: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+}
+
+nav b {
+  margin-right: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 480px;
+  margin: 50px auto;
+  background: white;
+  padding: 32px;
+  border-radius: 24px;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.08);
+}
+
+input,
+select {
+  width: 100%;
+  padding: 14px 16px;
+  margin-top: 14px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: #b91c1c;
+}
+
+.status-message {
+  margin-top: 14px;
+  font-weight: 600;
+  color: #047857;
+}
+
+.status-message.error {
+  color: #b91c1c;
+}
